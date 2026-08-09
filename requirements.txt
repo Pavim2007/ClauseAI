@@ -1,0 +1,9 @@
+google-genai
+langgraph
+langchain
+pinecone-client
+python-dotenv
+streamlit
+pypdf
+python-docx
+tqdm
